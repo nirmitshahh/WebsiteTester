@@ -25,10 +25,15 @@
     <h1>Welcome to my website</h1>
     <p>This is my first website</p>
     <p>im learning html</p>
-    <button onclick="alert('hey')">Click me</button>
+    <button onclick="changeColor()">Click me</button>
     
     <script>
         console.log("test");
+        var count = 0;
+        function changeColor() {
+            count = count + 1;
+            document.body.style.backgroundColor = "green";
+        }
     </script>
 </body>
 </html>
