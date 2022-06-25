@@ -1,0 +1,19 @@
+body {
+    background-color: blue;
+    font-family: arial;
+    margin: 0;
+}
+h1 {
+    color: white;
+    text-align: center;
+}
+p {
+    color: yellow;
+}
+button {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
