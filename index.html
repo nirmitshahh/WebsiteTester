@@ -18,9 +18,13 @@
     <script>
         console.log("test");
         var count = 0;
+        var colors = ["blue", "green", "purple", "orange"];
         function changeColor() {
             count = count + 1;
-            document.body.style.backgroundColor = "green";
+            if (count > colors.length) {
+                count = 0;
+            }
+            document.body.style.backgroundColor = colors[count];
         }
     </script>
 </body>
