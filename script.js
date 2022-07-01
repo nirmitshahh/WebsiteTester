@@ -1,0 +1,16 @@
+console.log("test");
+var count = 0;
+var colors = ["blue", "green", "purple", "orange"];
+
+function changeColor() {
+    count = count + 1;
+    if (count > colors.length) {
+        count = 0;
+    }
+    document.body.style.backgroundColor = colors[count];
+}
+
+function showMessage() {
+    alert("this is my website!");
+}
+

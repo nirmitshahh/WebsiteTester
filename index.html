@@ -10,23 +10,13 @@
     <p>im learning html</p>
     <p>check out this cool button</p>
     <button onclick="changeColor()">Click me</button>
+    <button onclick="showMessage()">Another button</button>
     <div>
         <h2>About me</h2>
         <p>just a guy learning to code</p>
     </div>
     
-    <script>
-        console.log("test");
-        var count = 0;
-        var colors = ["blue", "green", "purple", "orange"];
-        function changeColor() {
-            count = count + 1;
-            if (count > colors.length) {
-                count = 0;
-            }
-            document.body.style.backgroundColor = colors[count];
-        }
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
 
