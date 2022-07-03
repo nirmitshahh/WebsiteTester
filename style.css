@@ -9,6 +9,12 @@ h1 {
     text-align: center;
 }
 
+.about {
+    background-color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
 button {
     background-color: green;
     color: white;
