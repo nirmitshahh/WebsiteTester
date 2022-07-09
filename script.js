@@ -4,7 +4,7 @@ var colors = ["blue", "green", "purple", "orange"];
 
 function changeColor() {
     count = count + 1;
-    if (count > colors.length) {
+    if (count >= colors.length) {
         count = 0;
     }
     document.body.style.backgroundColor = colors[count];
@@ -12,5 +12,11 @@ function changeColor() {
 
 function showMessage() {
     alert("this is my website!");
+}
+
+var clickCount = 0;
+function countClicks() {
+    clickCount++;
+    console.log("clicked " + clickCount + " times");
 }
 
