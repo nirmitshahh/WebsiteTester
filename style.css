@@ -26,5 +26,8 @@ button {
 }
 div {
     margin-top: 30px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
 }
 
