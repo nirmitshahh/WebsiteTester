@@ -8,3 +8,6 @@ function getRandomColor() {
     return colors[Math.floor(Math.random() * colors.length)];
 }
 
+// testing something
+console.log("website loaded");
+
