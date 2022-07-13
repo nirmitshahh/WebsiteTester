@@ -20,3 +20,12 @@ function countClicks() {
     console.log("clicked " + clickCount + " times");
 }
 
+function greetUser() {
+    var name = document.getElementById("nameInput").value;
+    if (name) {
+        alert("hey " + name + "!");
+    } else {
+        alert("enter a name first");
+    }
+}
+
