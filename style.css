@@ -1,7 +1,8 @@
 body {
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     background-color: #e0e0e0;
     margin: 20px;
+    padding: 10px;
 }
 
 h1 {
