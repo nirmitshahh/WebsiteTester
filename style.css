@@ -24,6 +24,14 @@ button {
     margin: 5px;
     cursor: pointer;
 }
+button:hover {
+    background-color: darkred;
+}
+input {
+    padding: 8px;
+    margin: 5px;
+    border: 2px solid white;
+}
 div {
     margin-top: 30px;
     padding: 15px;
