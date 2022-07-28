@@ -37,3 +37,7 @@ function randomColor() {
     document.body.style.backgroundColor = "rgb(" + r + "," + g + "," + b + ")";
 }
 
+window.onload = function() {
+    console.log("page loaded");
+};
+
